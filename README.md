@@ -5,7 +5,6 @@
 # 👋 Hi, I'm Md Kawsar Ahmed Zihad
 
 ### Full Stack JavaScript Developer | MERN Stack | Next.js | TypeScript
-
 <p>
 <a href="https://www.mdzihad.xyz">
 <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/>
