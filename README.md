@@ -8,7 +8,7 @@
 ### Full Stack JavaScript Developer | MERN Stack | Next.js | TypeScript
 
 <p>
-<a href="https://www.mdzihad.xyz">
+<a href="https://www.itsmdzihad.com">
 <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/>
 </a>
 
